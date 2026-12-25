@@ -29,3 +29,68 @@ body.light-mode{--bg:#14231f;--surface:#1d302a;--ink:#f5f3e9;--muted:#b8c4bc;--l
 .quality-practice .main-title:before{content:'03 / HOW I TEST'}.quality-practice .port-text{max-width:760px}.practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.practice-card{position:relative;display:grid;grid-template-columns:42px 1fr;gap:13px;align-items:start;min-height:170px;padding:20px;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--accent);box-shadow:4px 4px 0 var(--soft)}.practice-index{font:700 12px Manrope,sans-serif;color:var(--accent);letter-spacing:1px}.practice-card h3{font:700 16px/1.35 Manrope,sans-serif;margin:0 0 8px}.practice-card p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}.practice-tag{grid-column:2;color:var(--accent);font-size:9px;letter-spacing:1.3px;font-weight:700;margin-top:4px}.practice-flow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px;padding:16px 18px;background:var(--soft);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.2px}.practice-flow i{font-size:10px;color:var(--accent)}#portfolio .main-title:before{content:'04 / SELECTED WORK'}.certifications .main-title:before{content:'05 / CREDENTIALS'}#blogs .main-title:before{content:'06 / FIELD NOTES'}#contact .main-title:before{content:'07 / CONNECT'}
 @media(max-width:900px){.nav-links{gap:14px;font-size:12px}.practice-flow{flex-wrap:wrap;justify-content:flex-start}}
 @media(max-width:650px){.practice-grid{grid-template-columns:1fr}.practice-card{min-height:0}.practice-flow{gap:9px 12px;font-size:10px}.practice-flow i{display:none}}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.site-footer-inner {
+  max-width: var(--max);
+  width: calc(100% - 48px);
+  margin-inline: auto;
+  padding: 24px 48px 24px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 32px;
+}
+
+.footer-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.footer-identity p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.footer-links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.footer-links span {
+  color: var(--accent);
+}
+
+@media (max-width: 650px) {
+  .site-footer-inner {
+    width: calc(100% - 40px);
+    padding-right: 48px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
